@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flexio</title>
+    <title>Flexio - Home</title>
     <link href="{{ asset('css/app.css') }}" rel="stylesheet">
 </head>
 <body>
-    <div class="container mt-5">
-        <h1 class="text-center">Home to Flexio</h1>
-        <p class="text-center">
-            <i class="bi bi-house-door-fill"></i> Home
-        </p>
-    </div>
+    @include('partials.navbar')
 
+    <header class="container text-center mt-5">
+        <h1>Welcome to Flexio</h1>
+        <p class="lead">Your partner in SEO Marketing and HR Services.</p>
+        <a href="/services" class="btn btn-primary mt-4">Our Services</a>
+    </header>
+
+    @include('partials.footer')
     <script src="{{ asset('js/app.js') }}"></script>
 </body>
 </html>
